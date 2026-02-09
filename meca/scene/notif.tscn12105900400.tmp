@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdcof0ybwgmy0"]
+
+[ext_resource type="Script" uid="uid://uibnpf3a4yt7" path="res://notif.gd" id="1_nbaj0"]
+
+[node name="TextureRect" type="TextureRect"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nbaj0")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="."]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 507.0
+offset_top = 291.0
+offset_right = 680.0
+offset_bottom = 388.0
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="CoutSpinBox" type="SpinBox" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+min_value = 500.0
+max_value = inf
+value = 500.0
+allow_greater = true
+alignment = 1
+
+[node name="EnvoyerButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Cout de la réparation"
+
+[node name="InfoLabel" type="RichTextLabel" parent="VBoxContainer"]
+layout_mode = 2
